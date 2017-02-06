@@ -8,6 +8,7 @@ The following parties have agreed to provide data sets:
 
 * BARRY LAWRENCE RUDERMAN ANTIQUE MAPS INC. [high resolution digital maps]
 * BRITISH LIBRARY MAPS [georeferenced digital maps]
+* CENTRE FOR METROPOLITAN HISTORY/IHR [raster & vector data for Morgan map of London (1682) & Rocque map of London (1746)
 * CITiZAN [coastal data]
 * GB1900.ORG [UNIVERSITY OF PORTSMOUTH - HISTORICAL GIS GROUP] [georeferenced nametag data]
 * MARINELIVES [occupational data; lighter, wherry & ship movement data]
