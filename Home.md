@@ -18,7 +18,7 @@ The following parties have agreed to provide data sets:
 * DR CRAIG SPENCE [Social Atlas 1690; accidental deaths in London]
 * THAMES DISCOVERY PROGRAMME [riverine data]
 * TIDEWAY [borehole data; map data]
-* THE NATIONAL ARCHIVES [digital maps; digital images]
+* THE NATIONAL ARCHIVES [digital maps; digital images; ballads]
 
 We are still in discussion with several parties about possible data partnership and provision. These include: 
 
