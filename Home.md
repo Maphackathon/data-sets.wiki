@@ -11,6 +11,7 @@ The following parties have agreed to provide data sets:
 * CENTRE FOR METROPOLITAN HISTORY/IHR [raster & vector data for Morgan map of London (1682) & Rocque map of London (1746)
 * CITiZAN [coastal data]
 * GB1900.ORG [UNIVERSITY OF PORTSMOUTH - HISTORICAL GIS GROUP] [georeferenced nametag data]
+* LOUISE FALCINI [?????]
 * MARINELIVES [occupational data; lighter, wherry & ship movement data]
 * MUSEUM OF LONDON ARCHAEOLOGY [MOLA] [various]
 * ORDNANCE SURVEY [topographical & hydrological data]
@@ -32,6 +33,7 @@ We are still in discussion with several parties about possible data partnership 
 * CENTRE FOR METROPOLITAN HISTORY/IHR - Professor Matthew Davies
 * CITiZAN - Stephanie Ostrich
 * GB1900.ORG [UNIVERSITY OF PORTSMOUTH - HISTORICAL GIS GROUP] - Michael Stoner; Professor Humphrey Southwood
+* LOUISE FALCINI - Louise Falcini
 * MARINELIVES - Colin Greenstreet
 * MUSEUM OF LONDON ARCHAEOLOGY [MOLA] [various]
 * NATIONAL MARITIME MUSEUM - Megan Barford; Chris King
